@@ -1,0 +1,22 @@
+{
+  "name": "crypto-terminal",
+  "version": "1.0.0",
+  "description": "Bloomberg-type CLI terminal for crypto markets with real-time data",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "build": "bun build src/index.ts --target=bun --outdir=dist --minify",
+    "test": "bun run src/index.ts --test",
+    "watch": "bun run src/index.ts --watch"
+  },
+  "keywords": ["crypto", "terminal", "cli", "bloomberg", "bitcoin", "ethereum", "trading"],
+  "author": "Everald Tah (veraldlabs)",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "blessed": "^0.1.81",
+    "conf": "^12.0.0",
+    "ora": "^5.4.1"
+  }
+}
